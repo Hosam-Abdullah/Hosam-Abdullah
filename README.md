@@ -5,12 +5,12 @@
 
 <p align="center">
   <a href="https://github.com/Hosam-Abdullah">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1500&center=true&vCenter=true&width=600&lines=I+build+secure+and+scalable+REST+APIs;C%23+%7C+ASP.NET+Core+%7C+EF+Core+%7C+SQL+Server;Learning+System+Design+and+Clean+Architecture" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1500&color=FF7A00&background=000000&center=true&vCenter=true&width=640&height=50&lines=I+build+secure+and+scalable+REST+APIs;C%23+%7C+ASP.NET+Core+%7C+EF+Core+%7C+SQL+Server;Learning+System+Design+and+Clean+Architecture" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Hosam-Abdullah&style=flat&color=0D4430" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Hosam-Abdullah&style=flat&color=FF7A00" alt="Profile views" />
 </p>
 
 ---
@@ -26,13 +26,15 @@
 ## 🛠️ Tech stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,mssql,azure,angular,js,mongodb,git,github" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet" alt="C# and .NET" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" height="48" alt="SQL Server" />
+  <img src="https://skillicons.dev/icons?i=azure,angular,js,mongodb,git,github" alt="Azure, Angular, JavaScript, MongoDB, Git, GitHub" />
 </p>
 
-**Backend:** C#, ASP.NET Core (Web API + MVC), Entity Framework Core, LINQ
-**Databases:** SQL Server, MongoDB
-**Practices:** REST APIs, N-Tier architecture, JWT Authentication & multi-role Authorization, Swagger/OpenAPI
-**Testing & libraries:** xUnit, Moq, FluentAssertions, QuestPDF, BCrypt
+- **Backend:** C#, ASP.NET Core (Web API + MVC), Entity Framework Core, LINQ
+- **Databases:** SQL Server, MongoDB
+- **Practices:** REST APIs, N-Tier architecture, JWT Authentication & multi-role Authorization, Swagger/OpenAPI
+- **Testing & libraries:** xUnit, Moq, FluentAssertions, QuestPDF, BCrypt
 
 ## 🚀 Featured projects
 
@@ -80,15 +82,12 @@
 
 **Also:** 🏆 **TripMinder** — trip planning platform for Egypt (graduation project, team leader, Top 20 at my university).
 
-## 📊 GitHub stats
+## 🧩 LeetCode
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Hosam-Abdullah&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hosam-Abdullah&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Hosam-Abdullah&theme=tokyonight&hide_border=true" alt="Streak stats" />
+  <a href="https://leetcode.com/u/hosam_engineer">
+    <img src="https://leetcard.jacoblin.cool/hosam_engineer?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats" />
+  </a>
 </p>
 
 ## 📫 Contact
