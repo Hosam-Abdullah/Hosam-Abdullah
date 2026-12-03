@@ -82,6 +82,19 @@
 
 **Also:** 🏆 **TripMinder** — trip planning platform for Egypt (graduation project, team leader, Top 20 at my university).
 
+## 🎓 FinTech Fundamentals: Payment Systems for Developers (Arabic)
+
+A series of **22 animated lessons** in Arabic that I made to learn the payments domain and connect the business side with the technical side: from the Pay button to Production.
+
+<p align="center">
+  <a href="https://github.com/Hosam-Abdullah/Hosam-Abdullah/blob/main/FinTech-Fundamentals.md">
+    <img src="https://img.shields.io/badge/Open%20the%20full%20course%20page-FF7A00?style=for-the-badge&labelColor=000000" alt="Open the full course page" />
+  </a>
+  <a href="https://www.youtube.com/playlist?list=PLIAaZ9Ni_J38">
+    <img src="https://img.shields.io/badge/Watch%20the%20playlist-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch the playlist" />
+  </a>
+</p>
+
 ## 🧩 LeetCode
 
 <p align="center">
