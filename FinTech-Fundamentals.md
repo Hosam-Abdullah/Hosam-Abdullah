@@ -82,7 +82,7 @@ flowchart LR
       <br /><a href="https://www.youtube.com/watch?v=fIVAW9rBn14&list=PLIAaZ9Ni_J38">▶ Watch</a>
     </td>
     <td align="center" valign="top" width="33%">
-      <a href="https://www.youtube.com/watch?v=uCfCIvcLkZw&list=PLIAaZ9Ni_J38"><img src="https://img.youtube.com/vi/uCfCIvcLkZw/hqdefault.jpg" alt="Lesson 6: Void vs Refund" width="100%" /></a>
+      <a href="https://www.youtube.com/watch?v=uCfCIvcLkZw&list=PLIAaZ9Ni_J38"><img src="https://raw.githubusercontent.com/Hosam-Abdullah/Hosam-Abdullah/main/assets/lesson-06.jpg" alt="Lesson 6: Void vs Refund" width="100%" /></a>
       <br /><b>#06 · Void vs Refund</b>
       <br /><sub>Void ولا Refund؟ إمتى تستخدم كل واحد</sub>
       <br /><a href="https://www.youtube.com/watch?v=uCfCIvcLkZw&list=PLIAaZ9Ni_J38">▶ Watch</a>
