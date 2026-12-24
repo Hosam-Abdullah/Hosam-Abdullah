@@ -4,6 +4,12 @@
 <h3 align="center">Backend Software Engineer Intern (.NET) · Payment Gateway @ Geidea</h3>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/hosaamabdullah/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.youtube.com/@Hosam-Engineer"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="mailto:hosam.bzns@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/Hosam-Abdullah">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1500&color=FF7A00&background=000000&center=true&vCenter=true&width=640&height=50&lines=I+build+secure+and+scalable+REST+APIs;C%23+%7C+ASP.NET+Core+%7C+EF+Core+%7C+SQL+Server;Learning+System+Design+and+Clean+Architecture" alt="Typing SVG" />
   </a>
@@ -17,11 +23,7 @@
 
 ## 👨‍💻 About me
 
-- 🏢 Backend Software Engineer Intern at **Geidea**, working in the **Payment Gateway** domain (since Sep 2026).
-- 🎓 Computer Science graduate, **Benha University** (2025), and **ITI** Full Stack .NET & Angular graduate.
-- 🏆 My graduation project, **TripMinder**, was selected in my university's **Top 20** graduation projects.
-- 📚 Currently improving: **System Design**, **ERD / database design**, **SOLID**, **Clean Architecture**, and **DSA**.
-- 📍 Cairo, Egypt.
+I build checkout APIs at **Geidea** in Cairo, Egypt. I studied computer science at **Benha University** (2025) and completed **ITI’s Full Stack .NET & Angular** program.
 
 ## 🛠️ Tech stack
 
@@ -31,14 +33,12 @@
   <img src="https://skillicons.dev/icons?i=azure,angular,js,mongodb,git,github" alt="Azure, Angular, JavaScript, MongoDB, Git, GitHub" />
 </p>
 
-- **Backend:** C#, ASP.NET Core (Web API + MVC), Entity Framework Core, LINQ
-- **Databases:** SQL Server, MongoDB
-- **Practices:** REST APIs, N-Tier architecture, JWT Authentication & multi-role Authorization, Swagger/OpenAPI
-- **Testing & libraries:** xUnit, Moq, FluentAssertions, QuestPDF, BCrypt
+**ASP.NET Core** for REST APIs, **EF Core** for data access, and **xUnit**, **Moq** and **FluentAssertions** for testing.
 
 ## 🚀 Featured projects
 
-> 🔒 The source code of these projects is in **private repositories**. Click a thumbnail to watch the full demo on my [YouTube channel](https://www.youtube.com/@Hosam-Engineer).
+[Watch the demos on YouTube](https://www.youtube.com/@Hosam-Engineer)<br />
+*(I keep client code private because the project owners haven’t authorized me to publish it.)*
 
 <table align="center">
   <tr>
@@ -80,11 +80,11 @@
   </tr>
 </table>
 
-**Also:** 🏆 **TripMinder** — trip planning platform for Egypt (graduation project, team leader, Top 20 at my university).
+🏆 I led the team behind **TripMinder**, a trip planner for Egypt and one of **Benha University’s top 20 graduation projects**.
 
 ## 🎓 FinTech Fundamentals: Payment Systems for Developers (Arabic)
 
-A series of **22 animated lessons** in Arabic that I made to learn the payments domain and connect the business side with the technical side: from the Pay button to Production.
+I made **22 animated lessons in Arabic** on how payments work, from checkout to production.
 
 <p align="center">
   <a href="https://github.com/Hosam-Abdullah/Hosam-Abdullah/blob/main/FinTech-Fundamentals.md">
@@ -101,12 +101,4 @@ A series of **22 animated lessons** in Arabic that I made to learn the payments 
   <a href="https://leetcode.com/u/hosam_engineer">
     <img src="https://leetcard.jacoblin.cool/hosam_engineer?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats" />
   </a>
-</p>
-
-## 📫 Contact
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/hosaamabdullah/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://www.youtube.com/@Hosam-Engineer"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
-  <a href="mailto:hosam.bzns@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>

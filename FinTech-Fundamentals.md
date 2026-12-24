@@ -21,16 +21,7 @@ So for each topic I used AI to explain the concept as an **animated video**. Thi
 
 ## 🗺️ Learning path
 
-```mermaid
-flowchart LR
-    A["🧭 Domain"] --> B["💳 Money"] --> C["🔐 Security"] --> D["🔌 Integration"] --> E["🛡️ Reliability"] --> F["🚀 Production"]
-    style A fill:#FF7A00,stroke:#000,color:#000
-    style B fill:#FF7A00,stroke:#000,color:#000
-    style C fill:#FF7A00,stroke:#000,color:#000
-    style D fill:#FF7A00,stroke:#000,color:#000
-    style E fill:#FF7A00,stroke:#000,color:#000
-    style F fill:#FF7A00,stroke:#000,color:#000
-```
+![Learning path: Domain → Money → Security → Integration → Reliability → Production](assets/fintech-learning-path.svg)
 
 > ▶ **New here? Start with lesson 1:** [إيه اللي بيحصل لما تدوس Pay؟](https://www.youtube.com/watch?v=McNFQA8nzdk&list=PLIAaZ9Ni_J38)
 
