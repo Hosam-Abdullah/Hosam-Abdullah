@@ -23,7 +23,9 @@
 
 ## 👨‍💻 About me
 
-I build APIs for installment payments at **Geidea**. I also make [short videos in Arabic](https://github.com/Hosam-Abdullah/Hosam-Abdullah/blob/main/FinTech-Fundamentals.md) explaining what happens behind the scenes when you tap **Pay**.
+I’m a backend software engineer working on **Geidea’s payment gateway**, with a focus on API design and reliability.
+
+Outside work, I make [short videos in Arabic](https://github.com/Hosam-Abdullah/Hosam-Abdullah/blob/main/FinTech-Fundamentals.md) about payment systems and enjoy books like *Atomic Habits*.
 
 <sub>Cairo, Egypt · Computer Science, Benha University (2025) · ITI Full Stack .NET & Angular</sub>
 
