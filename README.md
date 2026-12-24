@@ -94,18 +94,39 @@ Next.js · TypeScript
 <details>
 <summary>Project video demos</summary>
 
-> 🔒 The source code for client projects remains private because the project owners have not authorized its public release.
-
 [Watch the demos on YouTube](https://www.youtube.com/@Hosam-Engineer)
+
+**Projects with public source code**
 
 <table align="center">
   <tr>
-    <td width="50%"><a href="https://www.youtube.com/watch?v=EKje54ShlmQ"><img src="https://img.youtube.com/vi/EKje54ShlmQ/hqdefault.jpg" alt="Smart HR platform compliant with Egyptian Labor Law demo" width="100%" /></a></td>
-    <td width="50%"><a href="https://www.youtube.com/watch?v=BZHt2ysBAqw"><img src="https://img.youtube.com/vi/BZHt2ysBAqw/hqdefault.jpg" alt="End to End Online Booking System demo" width="100%" /></a></td>
+    <td align="center" width="50%">
+      <a href="https://www.youtube.com/watch?v=EKje54ShlmQ"><img src="https://img.youtube.com/vi/EKje54ShlmQ/hqdefault.jpg" alt="Smart HR platform compliant with Egyptian Labor Law demo" width="100%" /></a>
+      <br /><strong>Wakeel AI</strong>
+      <br /><a href="https://github.com/WakeelAI-Project/WakeelAI-Backend">View backend source code</a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://www.youtube.com/watch?v=BZHt2ysBAqw"><img src="https://img.youtube.com/vi/BZHt2ysBAqw/hqdefault.jpg" alt="End to End Online Booking System demo" width="100%" /></a>
+      <br /><strong>Online Booking System</strong>
+      <br /><a href="https://github.com/MuhammedMaklad/Online-Booking-System">View source code</a>
+    </td>
   </tr>
+</table>
+
+**Freelance projects**
+
+> 🔒 The source code for **Medical Center Management System** and **Nefertum E-Commerce Platform** remains private because the clients have not authorized its public release.
+
+<table align="center">
   <tr>
-    <td width="50%"><a href="https://www.youtube.com/watch?v=F3DC0prpdg8"><img src="https://img.youtube.com/vi/F3DC0prpdg8/hqdefault.jpg" alt="Medical Center Management System demo" width="100%" /></a></td>
-    <td width="50%"><a href="https://www.youtube.com/watch?v=NVb1ZBG7Ql4"><img src="https://img.youtube.com/vi/NVb1ZBG7Ql4/hqdefault.jpg" alt="Nefertum E-Commerce Platform demo" width="100%" /></a></td>
+    <td align="center" width="50%">
+      <a href="https://www.youtube.com/watch?v=F3DC0prpdg8"><img src="https://img.youtube.com/vi/F3DC0prpdg8/hqdefault.jpg" alt="Medical Center Management System demo" width="100%" /></a>
+      <br /><strong>Medical Center Management System</strong>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://www.youtube.com/watch?v=NVb1ZBG7Ql4"><img src="https://img.youtube.com/vi/NVb1ZBG7Ql4/hqdefault.jpg" alt="Nefertum E-Commerce Platform demo" width="100%" /></a>
+      <br /><strong>Nefertum E-Commerce Platform</strong>
+    </td>
   </tr>
 </table>
 
