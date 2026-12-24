@@ -23,7 +23,17 @@
 
 ## 👨‍💻 About me
 
-I build checkout APIs at **Geidea** in Cairo, Egypt. I studied computer science at **Benha University** (2025) and completed **ITI’s Full Stack .NET & Angular** program.
+I build checkout APIs and integrate installment payments at **Geidea** in Cairo, Egypt. I work with the SDK and Payment Gateway teams to prevent duplicate orders on retries and make checkout errors easier to handle.
+
+I studied computer science at **Benha University** (2025) and completed **ITI’s Full Stack .NET & Angular** program.
+
+## [WakeelAI Backend](https://github.com/WakeelAI-Project/WakeelAI-Backend) · [14 merged pull requests](https://github.com/WakeelAI-Project/WakeelAI-Backend/pulls?q=is%3Apr+is%3Amerged+author%3AHosam-Abdullah)
+
+I contributed to the ASP.NET Core API for this multi-tenant HR platform.
+
+- Built the [leave request workflow](https://github.com/WakeelAI-Project/WakeelAI-Backend/pull/13) so employees can submit requests and HR managers can approve or reject them.
+- Isolated company records with EF Core query filters. Added [integration tests](https://github.com/WakeelAI-Project/WakeelAI-Backend/pull/31) for cross-company access and duplicate submissions.
+- Strengthened [service-to-service authentication](https://github.com/WakeelAI-Project/WakeelAI-Backend/pull/36) and [normalized AI-generated leave types](https://github.com/WakeelAI-Project/WakeelAI-Backend/pull/57) so formatting differences wouldn’t block valid requests.
 
 ## 🛠️ Tech stack
 
@@ -37,6 +47,8 @@ I build checkout APIs at **Geidea** in Cairo, Egypt. I studied computer science 
 
 ## 🚀 Featured projects
 
+**[Event-Driven Architecture](https://github.com/Hosam-Abdullah/Event-Driven-Architecture)** · A .NET lab showing how order, restaurant, delivery and notification services exchange events through Amazon SNS and SQS.
+
 [Watch the demos on YouTube](https://www.youtube.com/@Hosam-Engineer)<br />
 *(I keep client code private because the project owners haven’t authorized me to publish it.)*
 
@@ -47,7 +59,8 @@ I build checkout APIs at **Geidea** in Cairo, Egypt. I studied computer science 
         <img src="https://img.youtube.com/vi/F3DC0prpdg8/hqdefault.jpg" alt="Medical Center Management System demo" width="100%" />
       </a>
       <br /><b>Medical Center Management System</b>
-      <br />.NET 10 · ASP.NET Core MVC · N-Tier · offline LAN deployment
+      <br />Clinic staff can manage daily operations over a local network without internet access.
+      <br /><sub>.NET 10 · ASP.NET Core MVC · N-Tier · offline LAN deployment</sub>
       <br /><a href="https://www.youtube.com/watch?v=F3DC0prpdg8">▶ Watch demo</a>
     </td>
     <td align="center" width="50%">
@@ -55,7 +68,8 @@ I build checkout APIs at **Geidea** in Cairo, Egypt. I studied computer science 
         <img src="https://img.youtube.com/vi/NVb1ZBG7Ql4/hqdefault.jpg" alt="Nefertum E-Commerce Platform demo" width="100%" />
       </a>
       <br /><b>Nefertum E-Commerce Platform</b>
-      <br />Bilingual (Arabic/English) perfume store · ASP.NET Core MVC
+      <br />Shoppers can browse the perfume catalog in Arabic or English.
+      <br /><sub>ASP.NET Core MVC</sub>
       <br /><a href="https://www.youtube.com/watch?v=NVb1ZBG7Ql4">▶ Watch demo</a>
     </td>
   </tr>
@@ -65,8 +79,9 @@ I build checkout APIs at **Geidea** in Cairo, Egypt. I studied computer science 
         <img src="https://img.youtube.com/vi/BZHt2ysBAqw/hqdefault.jpg" alt="End to End Online Booking System demo" width="100%" />
       </a>
       <br /><b>End to End Online Booking System</b>
-      <br />ASP.NET Core MVC · EF Core · SQL Server · Azure · Stripe · multi-role auth
-      <br /><a href="https://www.youtube.com/watch?v=BZHt2ysBAqw">▶ Watch demo</a>
+      <br />I built the property details, booking flow and My Bookings page so guests can manage reservations.
+      <br /><sub>ASP.NET Core MVC · EF Core · SQL Server · Azure · Stripe · multi-role auth</sub>
+      <br /><a href="https://www.youtube.com/watch?v=BZHt2ysBAqw">▶ Watch demo</a> · <a href="https://github.com/MuhammedMaklad/Online-Booking-System/pull/2">My contribution</a>
     </td>
     <td align="center" width="50%">
       <a href="https://www.youtube.com/watch?v=EKje54ShlmQ">
@@ -74,17 +89,18 @@ I build checkout APIs at **Geidea** in Cairo, Egypt. I studied computer science 
       </a>
       <br /><b>Smart HR Platform (Egyptian Labor Law)</b>
       <br />🥇 ITI graduation project — ranked 1st
-      <br />.NET 10 Web API · EF Core 10 (SQL Server) · MongoDB · JWT · QuestPDF · xUnit
+      <br />Helps HR teams manage employee records and leave requests under Egyptian labor law.
+      <br /><sub>.NET 10 Web API · EF Core 10 (SQL Server) · MongoDB · JWT · QuestPDF · xUnit</sub>
       <br /><a href="https://www.youtube.com/watch?v=EKje54ShlmQ">▶ Watch demo</a>
     </td>
   </tr>
 </table>
 
-🏆 I led the team behind **TripMinder**, a trip planner for Egypt and one of **Benha University’s top 20 graduation projects**.
+🏆 I led the team behind **[TripMinder](https://github.com/ahmed15ayman7/trip-minder)**, a trip planner for Egypt and one of **Benha University’s top 20 graduation projects**.
 
 ## 🎓 FinTech Fundamentals: Payment Systems for Developers (Arabic)
 
-I made **22 animated lessons in Arabic** on how payments work, from checkout to production.
+I made **22 animated lessons in Arabic** covering the payment lifecycle, webhooks, retries and distributed tracing.
 
 <p align="center">
   <a href="https://github.com/Hosam-Abdullah/Hosam-Abdullah/blob/main/FinTech-Fundamentals.md">
