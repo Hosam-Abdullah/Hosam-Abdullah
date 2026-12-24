@@ -91,10 +91,10 @@ Next.js · TypeScript
 
 - Led the team behind a trip planner for Egypt, selected as one of **Benha University’s top 20 graduation projects**.
 
-> 🔒 *(I keep client code private because the project owners haven’t authorized me to publish it.)*
-
 <details>
 <summary>Project video demos</summary>
+
+> 🔒 The source code for client projects remains private because the project owners have not authorized its public release.
 
 [Watch the demos on YouTube](https://www.youtube.com/@Hosam-Engineer)
 
