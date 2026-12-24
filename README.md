@@ -23,17 +23,9 @@
 
 ## 👨‍💻 About me
 
-I build checkout APIs and integrate installment payments at **Geidea** in Cairo, Egypt. I work with the SDK and Payment Gateway teams to prevent duplicate orders on retries and make checkout errors easier to handle.
+I build APIs for installment payments at **Geidea**. I also make [short videos in Arabic](https://github.com/Hosam-Abdullah/Hosam-Abdullah/blob/main/FinTech-Fundamentals.md) explaining what happens behind the scenes when you tap **Pay**.
 
-I studied computer science at **Benha University** (2025) and completed **ITI’s Full Stack .NET & Angular** program.
-
-## [WakeelAI Backend](https://github.com/WakeelAI-Project/WakeelAI-Backend) · [14 merged pull requests](https://github.com/WakeelAI-Project/WakeelAI-Backend/pulls?q=is%3Apr+is%3Amerged+author%3AHosam-Abdullah)
-
-I contributed to the ASP.NET Core API for this multi-tenant HR platform.
-
-- Built the [leave request workflow](https://github.com/WakeelAI-Project/WakeelAI-Backend/pull/13) so employees can submit requests and HR managers can approve or reject them.
-- Isolated company records with EF Core query filters. Added [integration tests](https://github.com/WakeelAI-Project/WakeelAI-Backend/pull/31) for cross-company access and duplicate submissions.
-- Strengthened [service-to-service authentication](https://github.com/WakeelAI-Project/WakeelAI-Backend/pull/36) and [normalized AI-generated leave types](https://github.com/WakeelAI-Project/WakeelAI-Backend/pull/57) so formatting differences wouldn’t block valid requests.
+<sub>Cairo, Egypt · Computer Science, Benha University (2025) · ITI Full Stack .NET & Angular</sub>
 
 ## 🛠️ Tech stack
 
