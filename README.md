@@ -23,11 +23,12 @@
 
 ## 👨‍💻 About me
 
-I’m a backend software engineer working on **Geidea’s payment gateway**, with a focus on API design and reliability.
+I’m a backend software engineer working on **Geidea’s payment gateway**. I’m exploring **system design** and **software architecture** to understand how systems scale, handle failures and evolve over time.
 
-Outside work, I make [short videos in Arabic](https://github.com/Hosam-Abdullah/Hosam-Abdullah/blob/main/FinTech-Fundamentals.md) about payment systems and enjoy books like *Atomic Habits*.
+- I make [short videos in Arabic](https://github.com/Hosam-Abdullah/Hosam-Abdullah/blob/main/FinTech-Fundamentals.md) about how payment systems work.
+- I enjoy reading practical books like *Atomic Habits* and *The Pragmatic Programmer*.
 
-<sub>Cairo, Egypt · Computer Science, Benha University (2025) · ITI Full Stack .NET & Angular</sub>
+<sub>Cairo, Egypt · Computer Science, Benha University (2025) · ITI Full Stack .NET & Angular (2026)</sub>
 
 ## 🛠️ Tech stack
 
