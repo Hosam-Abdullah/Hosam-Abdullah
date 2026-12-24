@@ -30,7 +30,9 @@ I’m a backend software engineer working on **Geidea’s payment gateway**. I�
 
 <sub>Cairo, Egypt · Computer Science, Benha University (2025) · ITI Full Stack .NET & Angular (2026)</sub>
 
-## 🛠️ Tech stack
+---
+
+## 🧰 Tech Stack
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=cs,dotnet" alt="C# and .NET" />
@@ -38,60 +40,78 @@ I’m a backend software engineer working on **Geidea’s payment gateway**. I�
   <img src="https://skillicons.dev/icons?i=azure,angular,js,mongodb,git,github" alt="Azure, Angular, JavaScript, MongoDB, Git, GitHub" />
 </p>
 
-**ASP.NET Core** for REST APIs, **EF Core** for data access, and **xUnit**, **Moq** and **FluentAssertions** for testing.
+| Area | Technologies |
+| --- | --- |
+| **Languages** | C#, SQL, JavaScript |
+| **Backend** | .NET, ASP.NET Core Web API, MVC, REST APIs, JWT, role-based access control |
+| **Data** | SQL Server, MongoDB, Entity Framework Core, LINQ |
+| **Cloud & Messaging** | Microsoft Azure, Amazon SNS, Amazon SQS |
+| **Testing** | xUnit, Moq, FluentAssertions |
+| **Frontend** | Angular |
+| **Tools** | Git, GitHub, Swagger |
 
-## 🚀 Featured projects
+---
 
-**[Event-Driven Architecture](https://github.com/Hosam-Abdullah/Event-Driven-Architecture)** · A .NET lab showing how order, restaurant, delivery and notification services exchange events through Amazon SNS and SQS.
+## 🛠️ Projects
 
-[Watch the demos on YouTube](https://www.youtube.com/@Hosam-Engineer)<br />
-*(I keep client code private because the project owners haven’t authorized me to publish it.)*
+### [Smart HR Platform](https://www.youtube.com/watch?v=EKje54ShlmQ) · ITI graduation project · 🥇 Ranked 1st
+
+.NET 10 Web API · EF Core 10 · SQL Server · MongoDB · JWT · QuestPDF · xUnit
+
+- HR teams can manage employee records and approve or reject leave requests in one place, with workflows designed for Egyptian labor law.
+
+### [Event-Driven Architecture](https://github.com/Hosam-Abdullah/Event-Driven-Architecture)
+
+C# · ASP.NET Core · Amazon SNS · Amazon SQS
+
+- Built a .NET lab that models food ordering across **4 services** for orders, restaurants, delivery and notifications.
+- The order API publishes an event and returns `202 Accepted`. The delivery service assigns a driver once the restaurant accepts the order.
+
+### [Online Booking System](https://github.com/MuhammedMaklad/Online-Booking-System) · [Watch demo](https://www.youtube.com/watch?v=BZHt2ysBAqw)
+
+ASP.NET Core MVC · EF Core · SQL Server · Azure · Stripe · Role-based access control
+
+- Built the property details page and booking flow so guests can reserve a stay and manage it from **My Bookings**. [My contribution](https://github.com/MuhammedMaklad/Online-Booking-System/pull/2)
+
+### [Medical Center Management System](https://www.youtube.com/watch?v=F3DC0prpdg8)
+
+.NET 10 · ASP.NET Core MVC · N-tier architecture · LAN deployment
+
+- Designed the system to run on a clinic’s local network so staff can keep working without an internet connection.
+
+### [Nefertum E-Commerce Platform](https://www.youtube.com/watch?v=NVb1ZBG7Ql4)
+
+ASP.NET Core MVC
+
+- Built a bilingual perfume store where shoppers can browse the catalog in **Arabic and English**.
+
+### [TripMinder](https://github.com/ahmed15ayman7/trip-minder) · Benha University graduation project
+
+Next.js · TypeScript
+
+- Led the team behind a trip planner for Egypt, selected as one of **Benha University’s top 20 graduation projects**.
+
+> 🔒 *(I keep client code private because the project owners haven’t authorized me to publish it.)*
+
+<details>
+<summary>Project video demos</summary>
+
+[Watch the demos on YouTube](https://www.youtube.com/@Hosam-Engineer)
 
 <table align="center">
   <tr>
-    <td align="center" width="50%">
-      <a href="https://www.youtube.com/watch?v=F3DC0prpdg8">
-        <img src="https://img.youtube.com/vi/F3DC0prpdg8/hqdefault.jpg" alt="Medical Center Management System demo" width="100%" />
-      </a>
-      <br /><b>Medical Center Management System</b>
-      <br />Clinic staff can manage daily operations over a local network without internet access.
-      <br /><sub>.NET 10 · ASP.NET Core MVC · N-Tier · offline LAN deployment</sub>
-      <br /><a href="https://www.youtube.com/watch?v=F3DC0prpdg8">▶ Watch demo</a>
-    </td>
-    <td align="center" width="50%">
-      <a href="https://www.youtube.com/watch?v=NVb1ZBG7Ql4">
-        <img src="https://img.youtube.com/vi/NVb1ZBG7Ql4/hqdefault.jpg" alt="Nefertum E-Commerce Platform demo" width="100%" />
-      </a>
-      <br /><b>Nefertum E-Commerce Platform</b>
-      <br />Shoppers can browse the perfume catalog in Arabic or English.
-      <br /><sub>ASP.NET Core MVC</sub>
-      <br /><a href="https://www.youtube.com/watch?v=NVb1ZBG7Ql4">▶ Watch demo</a>
-    </td>
+    <td width="50%"><a href="https://www.youtube.com/watch?v=EKje54ShlmQ"><img src="https://img.youtube.com/vi/EKje54ShlmQ/hqdefault.jpg" alt="Smart HR platform compliant with Egyptian Labor Law demo" width="100%" /></a></td>
+    <td width="50%"><a href="https://www.youtube.com/watch?v=BZHt2ysBAqw"><img src="https://img.youtube.com/vi/BZHt2ysBAqw/hqdefault.jpg" alt="End to End Online Booking System demo" width="100%" /></a></td>
   </tr>
   <tr>
-    <td align="center" width="50%">
-      <a href="https://www.youtube.com/watch?v=BZHt2ysBAqw">
-        <img src="https://img.youtube.com/vi/BZHt2ysBAqw/hqdefault.jpg" alt="End to End Online Booking System demo" width="100%" />
-      </a>
-      <br /><b>End to End Online Booking System</b>
-      <br />I built the property details, booking flow and My Bookings page so guests can manage reservations.
-      <br /><sub>ASP.NET Core MVC · EF Core · SQL Server · Azure · Stripe · multi-role auth</sub>
-      <br /><a href="https://www.youtube.com/watch?v=BZHt2ysBAqw">▶ Watch demo</a> · <a href="https://github.com/MuhammedMaklad/Online-Booking-System/pull/2">My contribution</a>
-    </td>
-    <td align="center" width="50%">
-      <a href="https://www.youtube.com/watch?v=EKje54ShlmQ">
-        <img src="https://img.youtube.com/vi/EKje54ShlmQ/hqdefault.jpg" alt="Smart HR platform compliant with Egyptian Labor Law demo" width="100%" />
-      </a>
-      <br /><b>Smart HR Platform (Egyptian Labor Law)</b>
-      <br />🥇 ITI graduation project — ranked 1st
-      <br />Helps HR teams manage employee records and leave requests under Egyptian labor law.
-      <br /><sub>.NET 10 Web API · EF Core 10 (SQL Server) · MongoDB · JWT · QuestPDF · xUnit</sub>
-      <br /><a href="https://www.youtube.com/watch?v=EKje54ShlmQ">▶ Watch demo</a>
-    </td>
+    <td width="50%"><a href="https://www.youtube.com/watch?v=F3DC0prpdg8"><img src="https://img.youtube.com/vi/F3DC0prpdg8/hqdefault.jpg" alt="Medical Center Management System demo" width="100%" /></a></td>
+    <td width="50%"><a href="https://www.youtube.com/watch?v=NVb1ZBG7Ql4"><img src="https://img.youtube.com/vi/NVb1ZBG7Ql4/hqdefault.jpg" alt="Nefertum E-Commerce Platform demo" width="100%" /></a></td>
   </tr>
 </table>
 
-🏆 I led the team behind **[TripMinder](https://github.com/ahmed15ayman7/trip-minder)**, a trip planner for Egypt and one of **Benha University’s top 20 graduation projects**.
+</details>
+
+---
 
 ## 🎓 FinTech Fundamentals: Payment Systems for Developers (Arabic)
 
