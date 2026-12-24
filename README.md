@@ -1,7 +1,7 @@
 <!-- Note: GitHub does not play YouTube videos inside a README. The thumbnails open the video on YouTube when clicked. -->
 
 <h1 align="center">Hi, I'm Hosam Abdullah 👋</h1>
-<h3 align="center">Backend Software Engineer Intern (.NET) · Payment Gateway @ Geidea</h3>
+<h3 align="center">Backend Software Engineer (.NET) · Payment Gateway @ Geidea</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/hosaamabdullah/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
